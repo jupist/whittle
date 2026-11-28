@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --fg: #121213;
+  --muted: #787c7e;
+  --line: #d3d6da;
+  --strong: #878a8c;
+  --surface: #ffffff;
+  --green: #6aaa64;
+  --yellow: #c9b458;
+  --orange: #e08a3c;
+  --absent: #787c7e;
+  --on-tone: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121213;
+    --fg: #f8f8f8;
+    --muted: #818384;
+    --line: #3a3a3c;
+    --strong: #565758;
+    --surface: #121213;
+    --green: #538d4e;
+    --yellow: #b59f3b;
+    --orange: #c47a34;
+    --absent: #3a3a3c;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-strong: var(--strong);
+  --color-surface: var(--surface);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
+  --color-absent: var(--absent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  border-radius: 0 !important;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.rise {
+  animation: rise 220ms ease-out both;
+}
+
+/* Wordle-style tile flip on reveal. */
+@keyframes flip {
+  0% {
+    transform: rotateX(0);
+  }
+  50% {
+    transform: rotateX(90deg);
+  }
+  100% {
+    transform: rotateX(0);
+  }
+}
+.flip {
+  animation: flip 480ms ease-in-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise,
+  .flip {
+    animation: none;
+  }
+}

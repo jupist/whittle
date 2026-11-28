@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "2026-11-28",
+    "number": 1,
+    "rounds": [
+      {
+        "category": "Mammals",
+        "target": "Wombat",
+        "candidates": [
+          "Kangaroo",
+          "Koala",
+          "Wallaby",
+          "Platypus",
+          "Tasmanian devil",
+          "Quokka",
+          "Bandicoot",
+          "Wombat",
+          "Numbat",
+          "Badger"
+        ],
+        "bannedTokens": [
+          "wombats"
+        ],
+        "testClues": {
+          "snipe": [
+            "cube",
+            "burrower",
+            "stocky",
+            "cube-shaped"
+          ],
+          "decoy": [
+            "marsupial",
+            "australia"
+          ]
+        }
+      },
+      {
+        "category": "Paris landmarks",
+        "target": "Sacré-Cœur",
+        "candidates": [
+          "Arc de Triomphe",
+          "Louvre",
+          "Notre-Dame",
+          "Sacré-Cœur",
+          "Eiffel Tower",
+          "Panthéon",
+          "Moulin Rouge",
+          "Pont Neuf",
+          "Sainte-Chapelle",
+          "Palais Garnier"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Montmartre",
+            "hilltop",
+            "basilica"
+          ],
+          "decoy": [
+            "paris",
+            "landmark"
+          ]
+        }
+      },
+      {
+        "category": "Space",
+        "target": "Saturn",
+        "candidates": [
+          "Jupiter",
+          "Saturn",
+          "Uranus",
+          "Neptune",
+          "Mars",
+          "Pluto",
+          "Moon",
+          "Titan",
+          "Europa",
+          "Sun"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "rings",
+            "Cassini"
+          ],
+          "decoy": [
+            "planet",
+            "giant"
+          ]
+        }
+      },
+      {
+        "category": "Desserts",
+        "target": "Tiramisu",
+        "candidates": [
+          "Panna cotta",
+          "Cannoli",
+          "Gelato",
+          "Affogato",
+          "Zabaglione",
+          "Tiramisu",
+          "Crème brûlée",
+          "Profiterole",
+          "Black Forest cake",
+          "Trifle"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "ladyfinger",
+            "mascarpone"
+          ],
+          "decoy": [
+            "italian",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "category": "Insects",
+        "target": "Firefly",
+        "candidates": [
+          "Glowworm",
+          "Bee",
+          "Butterfly",
+          "Moth",
+          "Dragonfly",
+          "Mosquito",
+          "Ladybug",
+          "Beetle",
+          "Firefly",
+          "Cicada"
+        ],
+        "bannedTokens": [
+          "fireflies"
+        ],
+        "testClues": {
+          "snipe": [
+            "glow",
+            "lantern"
+          ],
+          "decoy": [
+            "summer",
+            "night"
+          ]
+        }
+      },
+      {
+        "category": "Countries",
+        "target": "Japan",
+        "candidates": [
+          "China",
+          "South Korea",
+          "Taiwan",
+          "Vietnam",
+          "Thailand",
+          "Philippines",
+          "Japan",
+          "Indonesia",
+          "Singapore",
+          "New Zealand"
+        ],
+        "bannedTokens": [
+          "nippon",
+          "nihon"
+        ],
+        "testClues": {
+          "snipe": [
+            "samurai",
+            "sushi"
+          ],
+          "decoy": [
+            "asia",
+            "island"
+          ]
+        }
+      },
+      {
+        "category": "Weather",
+        "target": "Tornado",
+        "candidates": [
+          "Hurricane",
+          "Typhoon",
+          "Cyclone",
+          "Waterspout",
+          "Dust devil",
+          "Blizzard",
+          "Thunderstorm",
+          "Tornado",
+          "Sandstorm",
+          "Derecho"
+        ],
+        "bannedTokens": [
+          "tornadoes"
+        ],
+        "testClues": {
+          "snipe": [
+            "funnel",
+            "twister"
+          ],
+          "decoy": [
+            "storm",
+            "wind"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29",
+    "number": 2,
+    "rounds": [
+      {
+        "category": "Pasta",
+        "target": "Farfalle",
+        "candidates": [
+          "Spaghetti",
+          "Penne",
+          "Rigatoni",
+          "Fusilli",
+          "Orecchiette",
+          "Conchiglie",
+          "Farfalle",
+          "Macaroni",
+          "Ravioli",
+          "Campanelle"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "butterfly",
+            "bowtie"
+          ],
+          "decoy": [
+            "italian",
+            "short"
+          ]
+        }
+      },
+      {
+        "category": "Anatomy",
+        "target": "Heart",
+        "candidates": [
+          "Brain",
+          "Lungs",
+          "Liver",
+          "Kidney",
+          "Stomach",
+          "Heart",
+          "Spleen",
+          "Pancreas",
+          "Diaphragm",
+          "Aorta"
+        ],
+        "bannedTokens": [
+          "hearts"
+        ],
+        "testClues": {
+          "snipe": [
+            "pump",
+            "cardiac"
+          ],
+          "decoy": [
+            "organ",
+            "body"
+          ]
+        }
+      },
+      {
+        "category": "Painters",
+        "target": "Van Gogh",
+        "candidates": [
+          "Monet",
+          "Renoir",
+          "Degas",
+          "Cézanne",
+          "Gauguin",
+          "Seurat",
+          "Van Gogh",
+          "Picasso",
+          "Matisse",
+          "Munch"
+        ],
+        "bannedTokens": [
+          "vincent"
+        ],
+        "testClues": {
+          "snipe": [
+            "sunflowers",
+            "ear"
+          ],
+          "decoy": [
+            "painter",
+            "impressionist"
+          ]
+        }
+      },
+      {
+        "category": "Winter sports",
+        "target": "Curling",
+        "candidates": [
+          "Bobsleigh",
+          "Luge",
+          "Biathlon",
+          "Figure skating",
+          "Ice hockey",
+          "Curling",
+          "Bowling",
+          "Bocce",
+          "Shuffleboard",
+          "Billiards"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "broom",
+            "sweeping"
+          ],
+          "decoy": [
+            "winter",
+            "ice"
+          ]
+        }
+      },
+      {
+        "category": "Mythical creatures",
+        "target": "Phoenix",
+        "candidates": [
+          "Dragon",
+          "Griffin",
+          "Unicorn",
+          "Pegasus",
+          "Hydra",
+          "Phoenix",
+          "Basilisk",
+          "Thunderbird",
+          "Roc",
+          "Firebird"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "ashes",
+            "rebirth"
+          ],
+          "decoy": [
+            "bird",
+            "legendary"
+          ]
+        }
+      },
+      {
+        "category": "Spiky fruits",
+        "target": "Pineapple",
+        "candidates": [
+          "Durian",
+          "Jackfruit",
+          "Dragon fruit",
+          "Rambutan",
+          "Pineapple",
+          "Lychee",
+          "Soursop",
+          "Mango",
+          "Papaya",
+          "Coconut"
+        ],
+        "bannedTokens": [
+          "pina",
+          "ananas"
+        ],
+        "testClues": {
+          "snipe": [
+            "dole",
+            "crown"
+          ],
+          "decoy": [
+            "tropical",
+            "spiky"
+          ]
+        }
+      },
+      {
+        "category": "Eerie instruments",
+        "target": "Theremin",
+        "candidates": [
+          "Musical saw",
+          "Ondes Martenot",
+          "Glass harmonica",
+          "Waterphone",
+          "Theremin",
+          "Synthesizer",
+          "Mellotron",
+          "Hurdy-gurdy",
+          "Pipe organ",
+          "Stylophone"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "touchless",
+            "antennas"
+          ],
+          "decoy": [
+            "spooky",
+            "instrument"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30",
+    "number": 3,
+    "rounds": [
+      {
+        "category": "Flightless birds",
+        "target": "Penguin",
+        "candidates": [
+          "Ostrich",
+          "Emu",
+          "Kiwi",
+          "Cassowary",
+          "Penguin",
+          "Rhea",
+          "Kakapo",
+          "Dodo",
+          "Takahe",
+          "Great auk"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "tuxedo",
+            "waddle",
+            "krill"
+          ],
+          "decoy": [
+            "flightless",
+            "bird"
+          ]
+        }
+      },
+      {
+        "category": "Canal cities",
+        "target": "Amsterdam",
+        "candidates": [
+          "Amsterdam",
+          "Bruges",
+          "Utrecht",
+          "St Petersburg",
+          "Venice",
+          "Stockholm",
+          "Copenhagen",
+          "Annecy",
+          "Suzhou",
+          "Hamburg"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Dutch",
+            "Rijksmuseum",
+            "tulips"
+          ],
+          "decoy": [
+            "canals",
+            "water"
+          ]
+        }
+      },
+      {
+        "category": "Programming languages",
+        "target": "Python",
+        "candidates": [
+          "Ruby",
+          "Perl",
+          "PHP",
+          "JavaScript",
+          "Java",
+          "Go",
+          "Rust",
+          "Python",
+          "R",
+          "Julia"
+        ],
+        "bannedTokens": [
+          "pythonic"
+        ],
+        "testClues": {
+          "snipe": [
+            "indentation",
+            "Guido"
+          ],
+          "decoy": [
+            "scripting",
+            "dynamic"
+          ]
+        }
+      },
+      {
+        "category": "Board games",
+        "target": "Shogi",
+        "candidates": [
+          "Checkers",
+          "Go",
+          "Shogi",
+          "Xiangqi",
+          "Backgammon",
+          "Othello",
+          "Chess",
+          "Stratego",
+          "Risk",
+          "Mancala"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Japanese",
+            "Japan",
+            "Habu"
+          ],
+          "decoy": [
+            "strategy",
+            "kings"
+          ]
+        }
+      },
+      {
+        "category": "Vegetables",
+        "target": "Artichoke",
+        "candidates": [
+          "Asparagus",
+          "Broccoli",
+          "Cauliflower",
+          "Cabbage",
+          "Brussels sprouts",
+          "Celery",
+          "Leek",
+          "Artichoke",
+          "Fennel",
+          "Kohlrabi"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "thistle",
+            "globe",
+            "bracts"
+          ],
+          "decoy": [
+            "green",
+            "leafy"
+          ]
+        }
+      },
+      {
+        "category": "Spotted dogs",
+        "target": "Great Dane",
+        "candidates": [
+          "Great Dane",
+          "English Setter",
+          "Catahoula",
+          "Dalmatian",
+          "Bluetick Coonhound",
+          "German Shorthaired Pointer",
+          "Australian Cattle Dog",
+          "Brittany",
+          "Pointer",
+          "Beagle"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Scooby",
+            "Marmaduke",
+            "giant"
+          ],
+          "decoy": [
+            "spots",
+            "dog"
+          ]
+        }
+      },
+      {
+        "category": "Edison-era inventions",
+        "target": "Phonograph",
+        "candidates": [
+          "Phonograph",
+          "Kinetoscope",
+          "Stock ticker",
+          "Light bulb",
+          "Carbon microphone",
+          "Telephone",
+          "Telegraph",
+          "Battery",
+          "Electric motor",
+          "Dynamo"
+        ],
+        "bannedTokens": [
+          "phonographs",
+          "gramophone"
+        ],
+        "testClues": {
+          "snipe": [
+            "recording",
+            "cylinder",
+            "records"
+          ],
+          "decoy": [
+            "edison",
+            "invention"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01",
+    "number": 4,
+    "rounds": [
+      {
+        "category": "Clear stones",
+        "target": "Cubic zirconia",
+        "candidates": [
+          "Cubic zirconia",
+          "Moissanite",
+          "White sapphire",
+          "Rock crystal",
+          "Diamond",
+          "Zircon",
+          "White topaz",
+          "Danburite",
+          "Swarovski crystal",
+          "Goshenite"
+        ],
+        "bannedTokens": [
+          "zirconium"
+        ],
+        "testClues": {
+          "snipe": [
+            "fake",
+            "imitation",
+            "cheap"
+          ],
+          "decoy": [
+            "sparkly",
+            "clear"
+          ]
+        }
+      },
+      {
+        "category": "Swiss-style cheeses",
+        "target": "Raclette",
+        "candidates": [
+          "Gruyère",
+          "Appenzeller",
+          "Raclette",
+          "Tête de Moine",
+          "Sbrinz",
+          "Vacherin",
+          "Emmental",
+          "Tilsit",
+          "Jarlsberg",
+          "Leerdammer"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "melted",
+            "scraped",
+            "scraping"
+          ],
+          "decoy": [
+            "swiss",
+            "cheese"
+          ]
+        }
+      },
+      {
+        "category": "Tentacled sea life",
+        "target": "Cuttlefish",
+        "candidates": [
+          "Squid",
+          "Cuttlefish",
+          "Nautilus",
+          "Jellyfish",
+          "Octopus",
+          "Sea anemone",
+          "Box jellyfish",
+          "Portuguese man o' war",
+          "Giant squid",
+          "Sea cucumber"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "cuttlebone",
+            "budgie"
+          ],
+          "decoy": [
+            "tentacles",
+            "ink"
+          ]
+        }
+      },
+      {
+        "category": "Sparkling wines",
+        "target": "Prosecco",
+        "candidates": [
+          "Prosecco",
+          "Cava",
+          "Crémant",
+          "Sekt",
+          "Champagne",
+          "Lambrusco",
+          "Asti",
+          "Franciacorta",
+          "Pét-nat",
+          "Moscato"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Veneto",
+            "spritz",
+            "Glera"
+          ],
+          "decoy": [
+            "bubbly",
+            "sparkling"
+          ]
+        }
+      },
+      {
+        "category": "Space jobs",
+        "target": "Cosmonaut",
+        "candidates": [
+          "Cosmonaut",
+          "Taikonaut",
+          "Astronomer",
+          "Astrophysicist",
+          "Astronaut",
+          "Rocket scientist",
+          "Mission controller",
+          "Flight director",
+          "Satellite engineer",
+          "Space tourist"
+        ],
+        "bannedTokens": [
+          "cosmonauts"
+        ],
+        "testClues": {
+          "snipe": [
+            "Soviet",
+            "Gagarin",
+            "Russian"
+          ],
+          "decoy": [
+            "space",
+            "rocket"
+          ]
+        }
+      },
+      {
+        "category": "Wrapped garments",
+        "target": "Kilt",
+        "candidates": [
+          "Sarong",
+          "Lungi",
+          "Lavalava",
+          "Hakama",
+          "Kilt",
+          "Fustanella",
+          "Dhoti",
+          "Skirt",
+          "Toga",
+          "Pareo"
+        ],
+        "bannedTokens": [
+          "kilts"
+        ],
+        "testClues": {
+          "snipe": [
+            "tartan",
+            "Scotland",
+            "bagpipes"
+          ],
+          "decoy": [
+            "skirt",
+            "wrap"
+          ]
+        }
+      },
+      {
+        "category": "Carnivorous plants",
+        "target": "Sundew",
+        "candidates": [
+          "Pitcher plant",
+          "Sundew",
+          "Butterwort",
+          "Bladderwort",
+          "Venus flytrap",
+          "Cobra lily",
+          "Waterwheel plant",
+          "Monkey cup",
+          "Corkscrew plant",
+          "Rainbow plant"
+        ],
+        "bannedTokens": [
+          "sundews",
+          "drosera"
+        ],
+        "testClues": {
+          "snipe": [
+            "sticky",
+            "dewdrops",
+            "droplets"
+          ],
+          "decoy": [
+            "carnivorous",
+            "insect"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02",
+    "number": 5,
+    "rounds": [
+      {
+        "category": "Watercraft",
+        "target": "Bathyscaphe",
+        "candidates": [
+          "Bathyscaphe",
+          "Diving bell",
+          "Torpedo",
+          "Submarine",
+          "Underwater ROV",
+          "Glass-bottom boat",
+          "Aircraft carrier",
+          "Destroyer",
+          "Hovercraft",
+          "Jet ski"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Trieste",
+            "Piccard",
+            "Mariana"
+          ],
+          "decoy": [
+            "underwater",
+            "navy"
+          ]
+        }
+      },
+      {
+        "category": "Elements",
+        "target": "Helium",
+        "candidates": [
+          "Hydrogen",
+          "Nitrogen",
+          "Oxygen",
+          "Neon",
+          "Helium",
+          "Argon",
+          "Krypton",
+          "Xenon",
+          "Radon",
+          "Carbon"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "balloon",
+            "squeaky",
+            "blimp"
+          ],
+          "decoy": [
+            "gas",
+            "light"
+          ]
+        }
+      },
+      {
+        "category": "Ballroom dances",
+        "target": "Tango",
+        "candidates": [
+          "Waltz",
+          "Foxtrot",
+          "Quickstep",
+          "Salsa",
+          "Tango",
+          "Rumba",
+          "Cha-cha",
+          "Samba",
+          "Paso doble",
+          "Viennese waltz"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Argentina",
+            "Piazzolla"
+          ],
+          "decoy": [
+            "ballroom",
+            "couple"
+          ]
+        }
+      },
+      {
+        "category": "Pastries",
+        "target": "Brioche",
+        "candidates": [
+          "Pain au chocolat",
+          "Brioche",
+          "Baguette",
+          "Danish",
+          "Croissant",
+          "Cinnamon roll",
+          "Kouign-amann",
+          "Madeleine",
+          "Crêpe",
+          "Éclair"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Antoinette",
+            "eggy",
+            "challah-like"
+          ],
+          "decoy": [
+            "french",
+            "flaky"
+          ]
+        }
+      },
+      {
+        "category": "Fish",
+        "target": "Trout",
+        "candidates": [
+          "Trout",
+          "Char",
+          "Steelhead",
+          "Tuna",
+          "Salmon",
+          "Cod",
+          "Mackerel",
+          "Sardine",
+          "Herring",
+          "Sea bass"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "rainbow",
+            "brook",
+            "Schubert"
+          ],
+          "decoy": [
+            "pink",
+            "fish"
+          ]
+        }
+      },
+      {
+        "category": "Sweets",
+        "target": "Meringue",
+        "candidates": [
+          "Cotton candy",
+          "Meringue",
+          "Nougat",
+          "Fudge",
+          "Marshmallow",
+          "Toffee",
+          "Gummy bear",
+          "Licorice",
+          "Jelly bean",
+          "Candy cane"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "pavlova",
+            "whites",
+            "egg-white"
+          ],
+          "decoy": [
+            "fluffy",
+            "sweet"
+          ]
+        }
+      },
+      {
+        "category": "African trees",
+        "target": "Shea",
+        "candidates": [
+          "Acacia",
+          "Marula",
+          "Mopane",
+          "Kapok",
+          "Baobab",
+          "Dragon blood tree",
+          "Umbrella thorn",
+          "Sausage tree",
+          "Shea",
+          "Jacaranda"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "butter",
+            "lotion",
+            "moisturizer"
+          ],
+          "decoy": [
+            "african",
+            "tree"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03",
+    "number": 6,
+    "rounds": [
+      {
+        "category": "Fictional detectives",
+        "target": "Hercule Poirot",
+        "candidates": [
+          "Hercule Poirot",
+          "Miss Marple",
+          "Dr Watson",
+          "Sherlock Holmes",
+          "Inspector Morse",
+          "Father Brown",
+          "Philip Marlowe",
+          "Sam Spade",
+          "Columbo",
+          "Nancy Drew"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Belgian",
+            "moustache",
+            "Belgium"
+          ],
+          "decoy": [
+            "detective",
+            "british"
+          ]
+        }
+      },
+      {
+        "category": "Greek deities",
+        "target": "Triton",
+        "candidates": [
+          "Zeus",
+          "Hades",
+          "Athena",
+          "Apollo",
+          "Poseidon",
+          "Ares",
+          "Hermes",
+          "Triton",
+          "Oceanus",
+          "Proteus"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "conch",
+            "merman"
+          ],
+          "decoy": [
+            "sea",
+            "trident"
+          ]
+        }
+      },
+      {
+        "category": "Kitchen tools",
+        "target": "Sieve",
+        "candidates": [
+          "Spatula",
+          "Ladle",
+          "Tongs",
+          "Rolling pin",
+          "Whisk",
+          "Grater",
+          "Colander",
+          "Peeler",
+          "Wooden spoon",
+          "Sieve"
+        ],
+        "bannedTokens": [
+          "sieves"
+        ],
+        "testClues": {
+          "snipe": [
+            "sift",
+            "sifting",
+            "mesh"
+          ],
+          "decoy": [
+            "baking",
+            "mix"
+          ]
+        }
+      },
+      {
+        "category": "Rivers",
+        "target": "Zambezi",
+        "candidates": [
+          "Amazon",
+          "Congo",
+          "Niger",
+          "Zambezi",
+          "Nile",
+          "Limpopo",
+          "Orange",
+          "Senegal",
+          "Mississippi",
+          "Yangtze"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Victoria",
+            "Zambia",
+            "Kariba"
+          ],
+          "decoy": [
+            "longest",
+            "africa"
+          ]
+        }
+      },
+      {
+        "category": "Balls & projectiles",
+        "target": "Shuttlecock",
+        "candidates": [
+          "Tennis ball",
+          "Squash ball",
+          "Ping pong ball",
+          "Pickleball",
+          "Shuttlecock",
+          "Racquetball",
+          "Volleyball",
+          "Frisbee",
+          "Hacky sack",
+          "Golf ball"
+        ],
+        "bannedTokens": [
+          "shuttle"
+        ],
+        "testClues": {
+          "snipe": [
+            "feathers",
+            "birdie",
+            "badminton"
+          ],
+          "decoy": [
+            "racket",
+            "net"
+          ]
+        }
+      },
+      {
+        "category": "Folk instruments",
+        "target": "Uilleann pipes",
+        "candidates": [
+          "Accordion",
+          "Harmonica",
+          "Didgeridoo",
+          "Hurdy-gurdy",
+          "Bagpipes",
+          "Oboe",
+          "Bassoon",
+          "Uilleann pipes",
+          "Pan flute",
+          "Concertina"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Irish",
+            "elbow",
+            "Ireland"
+          ],
+          "decoy": [
+            "drone",
+            "bag"
+          ]
+        }
+      },
+      {
+        "category": "Mountains",
+        "target": "K2",
+        "candidates": [
+          "K2",
+          "Kangchenjunga",
+          "Lhotse",
+          "Makalu",
+          "Everest",
+          "Annapurna",
+          "Nanga Parbat",
+          "Denali",
+          "Kilimanjaro",
+          "Mont Blanc"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Karakoram",
+            "Pakistan",
+            "savage"
+          ],
+          "decoy": [
+            "himalaya",
+            "mountain"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04",
+    "number": 7,
+    "rounds": [
+      {
+        "category": "Shapes",
+        "target": "Hexagon",
+        "candidates": [
+          "Triangle",
+          "Square",
+          "Pentagon",
+          "Heptagon",
+          "Hexagon",
+          "Octagon",
+          "Decagon",
+          "Rhombus",
+          "Trapezoid",
+          "Parallelogram"
+        ],
+        "bannedTokens": [
+          "hexagonal"
+        ],
+        "testClues": {
+          "snipe": [
+            "honeycomb",
+            "six",
+            "beehive"
+          ],
+          "decoy": [
+            "polygon",
+            "shape"
+          ]
+        }
+      },
+      {
+        "category": "Fairy tales",
+        "target": "Cinderella",
+        "candidates": [
+          "Snow White",
+          "Sleeping Beauty",
+          "Rapunzel",
+          "Cinderella",
+          "Little Red Riding Hood",
+          "Hansel and Gretel",
+          "Goldilocks",
+          "Rumpelstiltskin",
+          "Beauty and the Beast",
+          "The Little Mermaid"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "slipper",
+            "pumpkin",
+            "stepsisters"
+          ],
+          "decoy": [
+            "princess",
+            "fairy"
+          ]
+        }
+      },
+      {
+        "category": "Spices",
+        "target": "Saffron",
+        "candidates": [
+          "Turmeric",
+          "Cumin",
+          "Paprika",
+          "Cinnamon",
+          "Saffron",
+          "Cardamom",
+          "Vanilla",
+          "Nutmeg",
+          "Star anise",
+          "Sumac"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "crocus",
+            "stigma",
+            "paella"
+          ],
+          "decoy": [
+            "spice",
+            "yellow"
+          ]
+        }
+      },
+      {
+        "category": "Dinosaurs",
+        "target": "Stegosaurus",
+        "candidates": [
+          "Tyrannosaurus",
+          "Velociraptor",
+          "Triceratops",
+          "Stegosaurus",
+          "Brachiosaurus",
+          "Ankylosaurus",
+          "Diplodocus",
+          "Spinosaurus",
+          "Parasaurolophus",
+          "Pteranodon"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "plates",
+            "thagomizer"
+          ],
+          "decoy": [
+            "herbivore",
+            "jurassic"
+          ]
+        }
+      },
+      {
+        "category": "Card & casino games",
+        "target": "Poker",
+        "candidates": [
+          "Blackjack",
+          "Baccarat",
+          "Bridge",
+          "Rummy",
+          "Poker",
+          "Solitaire",
+          "Go Fish",
+          "Hearts",
+          "Uno",
+          "Roulette"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "bluff",
+            "flush",
+            "ante"
+          ],
+          "decoy": [
+            "cards",
+            "casino"
+          ]
+        }
+      },
+      {
+        "category": "Fabrics",
+        "target": "Corduroy",
+        "candidates": [
+          "Corduroy",
+          "Linen",
+          "Silk",
+          "Velvet",
+          "Denim",
+          "Tweed",
+          "Flannel",
+          "Chambray",
+          "Canvas",
+          "Wool"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "ridges",
+            "wales",
+            "ribbed"
+          ],
+          "decoy": [
+            "blue",
+            "cotton"
+          ]
+        }
+      },
+      {
+        "category": "Arctic & ocean mammals",
+        "target": "Narwhal",
+        "candidates": [
+          "Beluga",
+          "Orca",
+          "Blue whale",
+          "Humpback whale",
+          "Narwhal",
+          "Sperm whale",
+          "Walrus",
+          "Dolphin",
+          "Bowhead whale",
+          "Manatee"
+        ],
+        "bannedTokens": [
+          "narwhals"
+        ],
+        "testClues": {
+          "snipe": [
+            "unicorn",
+            "spiral"
+          ],
+          "decoy": [
+            "tusk",
+            "arctic"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05",
+    "number": 8,
+    "rounds": [
+      {
+        "category": "Constellations",
+        "target": "Orion",
+        "candidates": [
+          "Ursa Major",
+          "Ursa Minor",
+          "Cassiopeia",
+          "Orion",
+          "Cygnus",
+          "Scorpius",
+          "Leo",
+          "Taurus",
+          "Gemini",
+          "Andromeda"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "belt",
+            "hunter",
+            "Betelgeuse"
+          ],
+          "decoy": [
+            "stars",
+            "sky"
+          ]
+        }
+      },
+      {
+        "category": "Japanese & Asian dishes",
+        "target": "Soba",
+        "candidates": [
+          "Udon",
+          "Soba",
+          "Pho",
+          "Laksa",
+          "Ramen",
+          "Miso soup",
+          "Sushi",
+          "Tempura",
+          "Gyoza",
+          "Pad thai"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "buckwheat"
+          ],
+          "decoy": [
+            "noodles",
+            "japanese"
+          ]
+        }
+      },
+      {
+        "category": "Ancient sites",
+        "target": "Machu Picchu",
+        "candidates": [
+          "Petra",
+          "Angkor Wat",
+          "Chichen Itza",
+          "Teotihuacan",
+          "Machu Picchu",
+          "Tikal",
+          "Great Zimbabwe",
+          "Pompeii",
+          "Acropolis",
+          "Stonehenge"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Inca",
+            "Peru",
+            "Andes"
+          ],
+          "decoy": [
+            "ruins",
+            "ancient"
+          ]
+        }
+      },
+      {
+        "category": "Flowers",
+        "target": "Marigold",
+        "candidates": [
+          "Daffodil",
+          "Tulip",
+          "Marigold",
+          "Dandelion",
+          "Sunflower",
+          "Buttercup",
+          "Daisy",
+          "Rose",
+          "Lavender",
+          "Lotus"
+        ],
+        "bannedTokens": [
+          "marigolds"
+        ],
+        "testClues": {
+          "snipe": [
+            "garland",
+            "calendula",
+            "Muertos"
+          ],
+          "decoy": [
+            "yellow",
+            "summer"
+          ]
+        }
+      },
+      {
+        "category": "Languages",
+        "target": "Sanskrit",
+        "candidates": [
+          "Greek",
+          "Sanskrit",
+          "Hebrew",
+          "Esperanto",
+          "Latin",
+          "Italian",
+          "French",
+          "Spanish",
+          "Portuguese",
+          "Romanian"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Vedas",
+            "Hindu",
+            "Devanagari"
+          ],
+          "decoy": [
+            "dead",
+            "ancient"
+          ]
+        }
+      },
+      {
+        "category": "Toys",
+        "target": "Rubik's Cube",
+        "candidates": [
+          "Yo-yo",
+          "Slinky",
+          "Lego",
+          "Etch A Sketch",
+          "Rubik's Cube",
+          "Jigsaw puzzle",
+          "Kaleidoscope",
+          "Spinning top",
+          "Fidget spinner",
+          "Tamagotchi"
+        ],
+        "bannedTokens": [
+          "rubiks",
+          "rubik"
+        ],
+        "testClues": {
+          "snipe": [
+            "twisty",
+            "scramble",
+            "colors"
+          ],
+          "decoy": [
+            "puzzle",
+            "toy"
+          ]
+        }
+      },
+      {
+        "category": "Hats",
+        "target": "Panama hat",
+        "candidates": [
+          "Stetson",
+          "Panama hat",
+          "Fedora",
+          "Bowler",
+          "Sombrero",
+          "Top hat",
+          "Beret",
+          "Fez",
+          "Turban",
+          "Conical hat"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "Ecuador",
+            "toquilla",
+            "straw"
+          ],
+          "decoy": [
+            "brim",
+            "sun"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06",
+    "number": 9,
+    "rounds": [
+      {
+        "category": "Coffee drinks",
+        "target": "Cappuccino",
+        "candidates": [
+          "Espresso",
+          "Americano",
+          "Latte",
+          "Flat white",
+          "Cappuccino",
+          "Macchiato",
+          "Cortado",
+          "Mocha",
+          "Affogato",
+          "Ristretto"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "foam",
+            "frothy",
+            "capuchin"
+          ],
+          "decoy": [
+            "espresso",
+            "milk"
+          ]
+        }
+      },
+      {
+        "category": "Bones",
+        "target": "Patella",
+        "candidates": [
+          "Tibia",
+          "Fibula",
+          "Patella",
+          "Femur",
+          "Humerus",
+          "Radius",
+          "Ulna",
+          "Skull",
+          "Sternum",
+          "Clavicle"
+        ],
+        "bannedTokens": [
+          "kneecap",
+          "kneecaps"
+        ],
+        "testClues": {
+          "snipe": [
+            "knee"
+          ],
+          "decoy": [
+            "leg",
+            "bone"
+          ]
+        }
+      },
+      {
+        "category": "Sharks",
+        "target": "Hammerhead",
+        "candidates": [
+          "Great white",
+          "Tiger shark",
+          "Whale shark",
+          "Mako",
+          "Hammerhead",
+          "Bull shark",
+          "Nurse shark",
+          "Basking shark",
+          "Thresher shark",
+          "Goblin shark"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "mallet",
+            "T-shaped",
+            "cephalofoil"
+          ],
+          "decoy": [
+            "shark",
+            "predator"
+          ]
+        }
+      },
+      {
+        "category": "Cocktails",
+        "target": "Mojito",
+        "candidates": [
+          "Daiquiri",
+          "Piña colada",
+          "Cuba libre",
+          "Mai tai",
+          "Mojito",
+          "Caipirinha",
+          "Margarita",
+          "Cosmopolitan",
+          "Martini",
+          "Negroni"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "mint",
+            "spearmint",
+            "muddled"
+          ],
+          "decoy": [
+            "rum",
+            "cuban"
+          ]
+        }
+      },
+      {
+        "category": "Martial arts",
+        "target": "Judo",
+        "candidates": [
+          "Karate",
+          "Aikido",
+          "Jujutsu",
+          "Kendo",
+          "Judo",
+          "Sumo",
+          "Taekwondo",
+          "Kung fu",
+          "Muay Thai",
+          "Boxing"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "gentle",
+            "throws",
+            "Kano"
+          ],
+          "decoy": [
+            "japanese",
+            "belt"
+          ]
+        }
+      },
+      {
+        "category": "Tropical fruits",
+        "target": "Rambutan",
+        "candidates": [
+          "Jackfruit",
+          "Pineapple",
+          "Rambutan",
+          "Soursop",
+          "Durian",
+          "Lychee",
+          "Mangosteen",
+          "Dragon fruit",
+          "Breadfruit",
+          "Horned melon"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "hairy",
+            "hairs"
+          ],
+          "decoy": [
+            "spiky",
+            "tropical"
+          ]
+        }
+      },
+      {
+        "category": "Islands",
+        "target": "Iceland",
+        "candidates": [
+          "Greenland",
+          "Ireland",
+          "Faroe Islands",
+          "Svalbard",
+          "Iceland",
+          "Tasmania",
+          "Madagascar",
+          "Sri Lanka",
+          "Cuba",
+          "Hawaii"
+        ],
+        "bannedTokens": [
+          "icelandic"
+        ],
+        "testClues": {
+          "snipe": [
+            "geysers",
+            "Reykjavik",
+            "Björk"
+          ],
+          "decoy": [
+            "cold",
+            "island"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07",
+    "number": 10,
+    "rounds": [
+      {
+        "category": "Cosmic objects",
+        "target": "Black hole",
+        "candidates": [
+          "Neutron star",
+          "Pulsar",
+          "Quasar",
+          "White dwarf",
+          "Black hole",
+          "Red giant",
+          "Supernova",
+          "Nebula",
+          "Galaxy",
+          "Comet"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "singularity",
+            "Hawking",
+            "horizon"
+          ],
+          "decoy": [
+            "space",
+            "star"
+          ]
+        }
+      },
+      {
+        "category": "Hand tools",
+        "target": "Mallet",
+        "candidates": [
+          "Mallet",
+          "Screwdriver",
+          "Wrench",
+          "Pliers",
+          "Hammer",
+          "Saw",
+          "Chisel",
+          "Drill",
+          "Axe",
+          "Crowbar"
+        ],
+        "bannedTokens": [
+          "mallets"
+        ],
+        "testClues": {
+          "snipe": [
+            "rubber",
+            "croquet",
+            "wooden"
+          ],
+          "decoy": [
+            "tool",
+            "hit"
+          ]
+        }
+      },
+      {
+        "category": "Brass instruments",
+        "target": "Trombone",
+        "candidates": [
+          "Trumpet",
+          "Tuba",
+          "French horn",
+          "Cornet",
+          "Trombone",
+          "Flugelhorn",
+          "Euphonium",
+          "Sousaphone",
+          "Bugle",
+          "Saxophone"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "slide",
+            "sackbut"
+          ],
+          "decoy": [
+            "brass",
+            "jazz"
+          ]
+        }
+      },
+      {
+        "category": "Breads",
+        "target": "Pretzel",
+        "candidates": [
+          "Pretzel",
+          "Baguette",
+          "Ciabatta",
+          "Focaccia",
+          "Bagel",
+          "Naan",
+          "Pita",
+          "Sourdough",
+          "Brioche",
+          "English muffin"
+        ],
+        "bannedTokens": [
+          "pretzels",
+          "brezel"
+        ],
+        "testClues": {
+          "snipe": [
+            "knot",
+            "twisted",
+            "Bavarian"
+          ],
+          "decoy": [
+            "round",
+            "chewy"
+          ]
+        }
+      },
+      {
+        "category": "Holidays",
+        "target": "Day of the Dead",
+        "candidates": [
+          "Christmas",
+          "Easter",
+          "Thanksgiving",
+          "Diwali",
+          "Halloween",
+          "Hanukkah",
+          "Day of the Dead",
+          "Valentine's Day",
+          "New Year's Eve",
+          "St Patrick's Day"
+        ],
+        "bannedTokens": [
+          "muertos"
+        ],
+        "testClues": {
+          "snipe": [
+            "Mexico",
+            "calavera",
+            "ofrenda"
+          ],
+          "decoy": [
+            "october",
+            "spooky"
+          ]
+        }
+      },
+      {
+        "category": "Lizards",
+        "target": "Chameleon",
+        "candidates": [
+          "Iguana",
+          "Gecko",
+          "Komodo dragon",
+          "Monitor lizard",
+          "Chameleon",
+          "Bearded dragon",
+          "Gila monster",
+          "Anole",
+          "Skink",
+          "Frilled lizard"
+        ],
+        "bannedTokens": [
+          "chameleons"
+        ],
+        "testClues": {
+          "snipe": [
+            "color-changing",
+            "camouflage"
+          ],
+          "decoy": [
+            "lizard",
+            "green"
+          ]
+        }
+      },
+      {
+        "category": "Famous ships",
+        "target": "Lusitania",
+        "candidates": [
+          "Lusitania",
+          "Mayflower",
+          "Santa Maria",
+          "Bismarck",
+          "Titanic",
+          "Mary Rose",
+          "Queen Mary",
+          "Endurance",
+          "HMS Victory",
+          "Britannic"
+        ],
+        "bannedTokens": [],
+        "testClues": {
+          "snipe": [
+            "torpedoed",
+            "1915"
+          ],
+          "decoy": [
+            "ship",
+            "sank"
+          ]
+        }
+      }
+    ]
+  }
+]
