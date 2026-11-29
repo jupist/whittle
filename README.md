@@ -38,6 +38,8 @@ None of these use a `NEXT_PUBLIC_` prefix, so none of them reach the client bund
 
 `data/puzzles.json` holds one entry per UTC date, each with 7 rounds. `bannedTokens` and `testClues` are server-only. The home page is today's level; every level is also playable at `/level/N` from the levels grid. If no puzzle matches today, the home page cycles through them. There are currently 10 days (2026-11-28 → 2026-12-07), validated against `perplexity/pplx-decider-v1.3:free` (69/70; the Narwhal set is easier than intended because "tusk" lands it at 71%). The free model has OpenRouter free-tier rate limits.
 
+**Bans.** Players have to describe the target, not rename it. `scripts/bans.json` lists, per target, its synonyms and other names, translations, the literal meaning of its name (farfalle → "butterfly", soba → "buckwheat"), nicknames, and for capitals/countries the capital or country. `node scripts/merge-bans.mjs` merges them into `bannedTokens`. Banned words are rejected with "That's another name for it, or a giveaway" and don't use up the guess. They're also caught with small misspellings, so check that legitimate clues still pass (`npm run validate -- --structure` flags any test word a ban rejects).
+
 Each round lists `snipe` words (fair clues that should land the target above 55%) and `decoy` words (the obvious first guess, which must stay at or below 60%).
 
 ```bash
@@ -46,7 +48,10 @@ npm run validate -- --failures      # only print failing rounds
 npm run validate -- 3 --round 2     # one round
 npm run validate -- 3 --round 2 --snipe "gondola" --decoy "canals"
 npm run validate -- --structure     # structure only, no model calls
+npm run validate -- --save-best     # also save each round's best snipe
 ```
+
+`--save-best` stores each round's highest-scoring snipe (with the model it was measured on) as `best`. After a guess under 10, `/api/guess` returns it as "WORD would have scored N", costing no extra model calls. Re-run it whenever you change the model or edit snipes; a `best` saved on a different model is ignored.
 
 ## Deploy
 

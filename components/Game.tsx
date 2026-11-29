@@ -194,9 +194,6 @@ export default function Game({ puzzle, levels, dailyId }: { puzzle: PublicPuzzle
       </header>
 
       <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-6 px-4 py-6">
-        <p className="-mb-3 text-center text-xs font-semibold uppercase tracking-widest text-muted">
-          Level {puzzle.number}
-        </p>
         <nav className="flex justify-center gap-1.5" aria-label="Sets">
           {day.results.map((r, i) => {
             const current = i === idx;
@@ -260,6 +257,18 @@ export default function Game({ puzzle, levels, dailyId }: { puzzle: PublicPuzzle
                     +{result.points}
                   </span>
                 </p>
+                {result.best && (
+                  <p className="flex items-center gap-2 text-sm">
+                    <span
+                      className="flex size-7 items-center justify-center font-mono text-xs font-bold"
+                      style={{ backgroundColor: tone(result.best.points), color: "var(--on-tone)" }}
+                    >
+                      {result.best.points}
+                    </span>
+                    <span className="font-semibold uppercase tracking-wide">{result.best.clue}</span>
+                    <span className="text-muted">would have scored {result.best.points}</span>
+                  </p>
+                )}
                 <button
                   onClick={goNext}
                   className="h-12 w-full bg-fg text-sm font-bold uppercase tracking-wider text-bg sm:w-56"
@@ -329,12 +338,12 @@ export default function Game({ puzzle, levels, dailyId }: { puzzle: PublicPuzzle
       <Modal open={modal === "help"} onClose={() => setModal(null)} title="How to play">
         <div className="space-y-4 text-[15px] leading-snug">
           <p>
-            Give an AI one word. It picks which of the {BOARD_SIZE} words you mean. Get it to pick the{" "}
+            Type one word. The judge picks which of the {BOARD_SIZE} words it points to. Get it to pick the{" "}
             <strong>highlighted</strong> one.
           </p>
           <ul className="list-disc space-y-1.5 pl-5">
             <li>One guess per set, {total} sets per level.</li>
-            <li>The surer the AI is, the more points, up to {MAX_POINTS}.</li>
+            <li>The surer the judge is, the more points, up to {MAX_POINTS}.</li>
             <li>No naming it or spelling it out. Describe it.</li>
           </ul>
           <div className="border-y border-line py-3">
@@ -344,8 +353,8 @@ export default function Game({ puzzle, levels, dailyId }: { puzzle: PublicPuzzle
             </p>
             {(
               [
-                ["paris", 0, "the AI picks the Eiffel Tower"],
-                ["montmartre", 10, "the AI is sure it's Sacré-Cœur"],
+                ["paris", 0, "the judge picks the Eiffel Tower"],
+                ["montmartre", 10, "the judge is sure it's Sacré-Cœur"],
               ] as const
             ).map(([word, pts, why]) => (
               <p key={word} className="mt-2 flex items-center gap-2.5">

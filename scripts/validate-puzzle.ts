@@ -6,15 +6,17 @@
  *   npm run validate -- 3 --round 2 --snipe "gondola" --decoy "italy"
  *   npm run validate -- --structure       # structural checks only, no model calls
  *   npm run validate -- --failures        # only print rounds that fail
+ *   npm run validate -- --save-best       # also store each round's best snipe for the post-guess reveal
  *
  * Each round should have at least one fair one-word "snipe" that makes the
  * target the clear pick, while obvious one-word "decoy" clues (the lazy answer)
  * must NOT hand it over. Reads SYSTEMONE_* from .env.local.
  */
+import { writeFileSync } from "node:fs";
 import puzzlesJson from "../data/puzzles.json";
 import { checkClue } from "../lib/antiCheese";
 import { BOARD_SIZE, ROUNDS_PER_DAY } from "../lib/game";
-import { evaluateClue, isMockMode } from "../lib/systemone";
+import { evaluateClue, isMockMode, modelId } from "../lib/systemone";
 import type { WhittlePuzzle, WhittleRound } from "../lib/types";
 
 const SNIPE_MIN = 0.55;
@@ -30,6 +32,7 @@ const flag = (name: string) => {
 const list = (s?: string) => (s ? s.split(",").map((x) => x.trim()).filter(Boolean) : undefined);
 const structureOnly = args.includes("--structure");
 const failuresOnly = args.includes("--failures");
+const saveBest = args.includes("--save-best");
 const roundSel = flag("--round");
 const selector = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 
@@ -84,6 +87,15 @@ async function validateRound(p: WhittlePuzzle, i: number): Promise<{ ok: boolean
   const lands = ({ ev, prob }: (typeof snipeRes)[number]) =>
     ev.choice === r.target && prob > SNIPE_MIN && ev.cheat <= 0.65;
   const anySnipe = snipeRes.some(lands);
+  if (saveBest) {
+    // Highest-scoring snipe where the target wins and it isn't a foul.
+    const top = snipeRes
+      .map((s, j) => ({ s, clue: snipes[j] }))
+      .filter(({ s }) => s.ev.choice === r.target && s.ev.cheat <= 0.65)
+      .sort((a, b) => b.s.prob - a.s.prob)[0];
+    if (top) r.best = { clue: top.clue, prob: Math.round(top.s.prob * 1000) / 1000, model: modelId() };
+    else delete r.best;
+  }
   if (!anySnipe) ok = false;
   snipeRes.forEach((s, j) => {
     const pass = lands(s);
@@ -164,6 +176,12 @@ async function main() {
     if (!failuresOnly || !ok) console.log(lines.join("\n"));
   }
   console.log(`\n${results.length - failed}/${results.length} rounds passed.`);
+  if (saveBest && !structureOnly) {
+    writeFileSync(new URL("../data/puzzles.json", import.meta.url), JSON.stringify(puzzles, null, 2) + "\n");
+    const withBest = puzzles.flatMap((p) => p.rounds).filter((r) => r.best);
+    const tens = withBest.filter((r) => r.best!.prob >= 0.95).length;
+    console.log(`Saved best words: ${withBest.length} rounds, ${tens} of them score 10.`);
+  }
   process.exit(failed || fatal ? 1 : 0);
 }
 

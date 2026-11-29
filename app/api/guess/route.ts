@@ -59,7 +59,7 @@ export async function POST(req: NextRequest) {
       evaluation = await evaluateClue(round, clue);
     } catch (e) {
       console.error(e);
-      return err("The judge is unavailable right now. Try again shortly.", 502);
+      return err("Scoring is unavailable right now. Try again shortly.", 502);
     }
     await cacheSet(cacheKey, evaluation);
   }
@@ -83,15 +83,24 @@ export async function POST(req: NextRequest) {
     .sort((a, b) => b[1] - a[1])
     .map(([label, prob], i) => ({ label, prob, rank: i + 1 }));
   const targetRow = ranked.find((r) => r.label === round.target)!;
+  const points = pointsFor(targetRow.prob);
+
+  // Reveal a stored better word, measured offline on this same model, so it costs no model call.
+  const known = round.best && round.best.model === modelId() ? round.best : undefined;
+  const best =
+    known && pointsFor(known.prob) > points && known.clue.toLowerCase() !== clue.toLowerCase()
+      ? { clue: known.clue, points: pointsFor(known.prob) }
+      : undefined;
 
   return NextResponse.json<GuessResult>({
     ...base,
     foul: false,
-    points: pointsFor(targetRow.prob),
+    points,
     targetRank: targetRow.rank,
     targetProb: targetRow.prob,
     top5: ranked.slice(0, 5),
     targetRow: targetRow.rank > 5 ? targetRow : undefined,
     probs: evaluation.probabilities,
+    best,
   });
 }

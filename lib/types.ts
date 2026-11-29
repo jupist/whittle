@@ -6,6 +6,8 @@ export interface WhittleRound {
   bannedTokens: string[]; // Extra disallowed roots/aliases beyond target
   /** One-word clues used by scripts/validate-puzzle.ts. Never sent to clients. */
   testClues?: { snipe: string[]; decoy: string[] };
+  /** Best-scoring test clue, saved by `npm run validate -- --save-best`. Never sent before a guess. */
+  best?: { clue: string; prob: number; model: string };
 }
 
 export interface WhittlePuzzle {
@@ -15,7 +17,7 @@ export interface WhittlePuzzle {
 }
 
 /** What the browser is allowed to see. */
-export type PublicRound = Omit<WhittleRound, "bannedTokens" | "testClues">;
+export type PublicRound = Omit<WhittleRound, "bannedTokens" | "testClues" | "best">;
 export interface PublicPuzzle {
   id: string;
   number: number;
@@ -44,6 +46,8 @@ export interface GuessResult {
   probs: Record<string, number>;
   cached?: boolean;
   mock?: boolean;
+  /** A known word that scores higher, shown after a guess under 10. */
+  best?: { clue: string; points: number };
 }
 
 export interface GuessError {

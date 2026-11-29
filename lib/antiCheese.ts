@@ -67,41 +67,47 @@ function maxDistance(len: number): number {
 
 interface BannedForm {
   form: string;
+  /** From bannedTokens (another name, translation or giveaway) rather than the target itself. */
+  alias: boolean;
   /** Whether a substantial fragment of this form ("wom" for wombat) also counts as naming it. */
   fragments: boolean;
 }
 
 /** Folded, space-free forms that a clue must not name. */
 function bannedForms(target: string, bannedTokens: string[]): BannedForm[] {
-  const forms = new Map<string, boolean>();
-  const add = (form: string, fragments: boolean) => forms.set(form, forms.get(form) || fragments);
+  const forms = new Map<string, { fragments: boolean; alias: boolean }>();
+  const add = (form: string, fragments: boolean, alias: boolean) => {
+    const prev = forms.get(form);
+    forms.set(form, { fragments: !!prev?.fragments || fragments, alias: prev ? prev.alias && alias : alias });
+  };
   const terms: [string, boolean][] = [[target, true], ...bannedTokens.map((t): [string, boolean] => [t, false])];
   for (const [term, isTarget] of terms) {
     const f = fold(term);
     if (!f) continue;
     // Fragments only apply to the target itself: "knee" is a fair clue even though "kneecap" is banned.
-    add(f.replace(/ /g, ""), isTarget);
+    add(f.replace(/ /g, ""), isTarget, !isTarget);
     // For multi-word targets ("Polar bear"), each meaningful word is also off limits.
     const words = f.split(" ");
-    if (words.length > 1) for (const w of words) if (w.length >= 4) add(w, false);
+    if (words.length > 1) for (const w of words) if (w.length >= 4) add(w, false, !isTarget);
   }
-  return [...forms].map(([form, fragments]) => ({ form, fragments }));
+  return [...forms].map(([form, v]) => ({ form, ...v }));
 }
 
-function namesTerm(foldedClue: string, banned: BannedForm[]): boolean {
+function namesTerm(foldedClue: string, banned: BannedForm[]): BannedForm | null {
   const tokens = foldedClue.split(" ").filter(Boolean);
   const squashed = foldedClue.replace(/ /g, "");
   const pieces = [...tokens, squashed];
-  for (const { form: b, fragments } of banned) {
+  for (const entry of banned) {
+    const { form: b, fragments } = entry;
     for (const piece of pieces) {
       if (!piece) continue;
-      if (piece.includes(b)) return true;
+      if (piece.includes(b)) return entry;
       // Clue fragment inside the target ("wom" for wombat) only counts when it's substantial.
-      if (fragments && b.includes(piece) && (piece.length >= 4 || piece.length * 2 >= b.length)) return true;
-      if (levenshtein(piece, b) <= maxDistance(b.length)) return true;
+      if (fragments && b.includes(piece) && (piece.length >= 4 || piece.length * 2 >= b.length)) return entry;
+      if (levenshtein(piece, b) <= maxDistance(b.length)) return entry;
     }
   }
-  return false;
+  return null;
 }
 
 export function checkClue(
@@ -121,8 +127,14 @@ export function checkClue(
   const banned = bannedForms(target, bannedTokens);
   const variants = new Set([fold(clue), ...leetVariants(clue).map(fold)]);
   for (const v of variants) {
-    if (v && namesTerm(v, banned))
-      return { ok: false, reason: "Too close to the answer. Describe it, don't name it." };
+    const hit = v ? namesTerm(v, banned) : null;
+    if (hit)
+      return {
+        ok: false,
+        reason: hit.alias
+          ? "That's another name for it, or a giveaway. Describe it instead."
+          : "Too close to the answer. Describe it, don't name it.",
+      };
   }
   return { ok: true, clue };
 }

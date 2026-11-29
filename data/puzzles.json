@@ -19,7 +19,8 @@
           "Badger"
         ],
         "bannedTokens": [
-          "wombats"
+          "wombats",
+          "vombatus"
         ],
         "testClues": {
           "snipe": [
@@ -32,6 +33,11 @@
             "marsupial",
             "australia"
           ]
+        },
+        "best": {
+          "clue": "cube-shaped",
+          "prob": 0.966,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -49,7 +55,11 @@
           "Sainte-Chapelle",
           "Palais Garnier"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "sacredheart",
+          "sagradocorazon",
+          "sacrocuore"
+        ],
         "testClues": {
           "snipe": [
             "Montmartre",
@@ -60,6 +70,11 @@
             "paris",
             "landmark"
           ]
+        },
+        "best": {
+          "clue": "hilltop",
+          "prob": 0.972,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -77,7 +92,13 @@
           "Europa",
           "Sun"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "saturno",
+          "saturne",
+          "kronos",
+          "cronus",
+          "dosei"
+        ],
         "testClues": {
           "snipe": [
             "rings",
@@ -87,6 +108,11 @@
             "planet",
             "giant"
           ]
+        },
+        "best": {
+          "clue": "rings",
+          "prob": 0.994,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -104,7 +130,10 @@
           "Black Forest cake",
           "Trifle"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "pickmeup",
+          "tiramesu"
+        ],
         "testClues": {
           "snipe": [
             "ladyfinger",
@@ -114,6 +143,11 @@
             "italian",
             "coffee"
           ]
+        },
+        "best": {
+          "clue": "mascarpone",
+          "prob": 0.986,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -132,17 +166,32 @@
           "Cicada"
         ],
         "bannedTokens": [
-          "fireflies"
+          "fireflies",
+          "lightningbug",
+          "luciernaga",
+          "luciole",
+          "gluhwurmchen",
+          "gluehwuermchen",
+          "lucciola",
+          "vagalume",
+          "pirilampo",
+          "hotaru"
         ],
         "testClues": {
           "snipe": [
             "glow",
-            "lantern"
+            "lantern",
+            "blinking"
           ],
           "decoy": [
             "summer",
             "night"
           ]
+        },
+        "best": {
+          "clue": "blinking",
+          "prob": 0.965,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -162,7 +211,12 @@
         ],
         "bannedTokens": [
           "nippon",
-          "nihon"
+          "nihon",
+          "tokyo",
+          "japon",
+          "giappone",
+          "japao",
+          "yamato"
         ],
         "testClues": {
           "snipe": [
@@ -173,6 +227,11 @@
             "asia",
             "island"
           ]
+        },
+        "best": {
+          "clue": "samurai",
+          "prob": 0.998,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -191,17 +250,23 @@
           "Derecho"
         ],
         "bannedTokens": [
-          "tornadoes"
+          "tornadoes",
+          "twister",
+          "tornade"
         ],
         "testClues": {
           "snipe": [
-            "funnel",
-            "twister"
+            "funnel"
           ],
           "decoy": [
             "storm",
             "wind"
           ]
+        },
+        "best": {
+          "clue": "funnel",
+          "prob": 0.956,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -225,16 +290,32 @@
           "Ravioli",
           "Campanelle"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "butterfly",
+          "butterflies",
+          "bowtie",
+          "bowties",
+          "farfalla",
+          "mariposa",
+          "papillon",
+          "schmetterling",
+          "strichetti"
+        ],
         "testClues": {
           "snipe": [
-            "butterfly",
-            "bowtie"
+            "winged",
+            "wings",
+            "pleated"
           ],
           "decoy": [
             "italian",
             "short"
           ]
+        },
+        "best": {
+          "clue": "winged",
+          "prob": 0.99,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -253,17 +334,29 @@
           "Aorta"
         ],
         "bannedTokens": [
-          "hearts"
+          "hearts",
+          "corazon",
+          "coeur",
+          "herz",
+          "cuore",
+          "coracao",
+          "kokoro",
+          "cardiac",
+          "cardio"
         ],
         "testClues": {
           "snipe": [
-            "pump",
-            "cardiac"
+            "pump"
           ],
           "decoy": [
             "organ",
             "body"
           ]
+        },
+        "best": {
+          "clue": "pump",
+          "prob": 0.993,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -293,6 +386,11 @@
             "painter",
             "impressionist"
           ]
+        },
+        "best": {
+          "clue": "sunflowers",
+          "prob": 0.997,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -310,7 +408,10 @@
           "Shuffleboard",
           "Billiards"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "chessonice",
+          "roaringgame"
+        ],
         "testClues": {
           "snipe": [
             "broom",
@@ -320,6 +421,11 @@
             "winter",
             "ice"
           ]
+        },
+        "best": {
+          "clue": "sweeping",
+          "prob": 0.995,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -337,7 +443,12 @@
           "Roc",
           "Firebird"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "fenix",
+          "fenice",
+          "phonix",
+          "fenghuang"
+        ],
         "testClues": {
           "snipe": [
             "ashes",
@@ -347,6 +458,11 @@
             "bird",
             "legendary"
           ]
+        },
+        "best": {
+          "clue": "rebirth",
+          "prob": 0.996,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -366,7 +482,8 @@
         ],
         "bannedTokens": [
           "pina",
-          "ananas"
+          "ananas",
+          "abacaxi"
         ],
         "testClues": {
           "snipe": [
@@ -377,6 +494,11 @@
             "tropical",
             "spiky"
           ]
+        },
+        "best": {
+          "clue": "crown",
+          "prob": 0.971,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -394,7 +516,11 @@
           "Pipe organ",
           "Stylophone"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "etherphone",
+          "termenvox",
+          "thereminvox"
+        ],
         "testClues": {
           "snipe": [
             "touchless",
@@ -404,6 +530,11 @@
             "spooky",
             "instrument"
           ]
+        },
+        "best": {
+          "clue": "touchless",
+          "prob": 0.991,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -427,7 +558,12 @@
           "Takahe",
           "Great auk"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "pinguino",
+          "pingouin",
+          "pinguin",
+          "pinguim"
+        ],
         "testClues": {
           "snipe": [
             "tuxedo",
@@ -438,6 +574,11 @@
             "flightless",
             "bird"
           ]
+        },
+        "best": {
+          "clue": "tuxedo",
+          "prob": 0.996,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -455,10 +596,14 @@
           "Suzhou",
           "Hamburg"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "netherlands",
+          "holland",
+          "dutch",
+          "mokum"
+        ],
         "testClues": {
           "snipe": [
-            "Dutch",
             "Rijksmuseum",
             "tulips"
           ],
@@ -466,6 +611,11 @@
             "canals",
             "water"
           ]
+        },
+        "best": {
+          "clue": "Rijksmuseum",
+          "prob": 0.997,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -495,6 +645,11 @@
             "scripting",
             "dynamic"
           ]
+        },
+        "best": {
+          "clue": "Guido",
+          "prob": 0.996,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -512,7 +667,11 @@
           "Risk",
           "Mancala"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "japanesechess",
+          "generalschess",
+          "shoogi"
+        ],
         "testClues": {
           "snipe": [
             "Japanese",
@@ -523,6 +682,11 @@
             "strategy",
             "kings"
           ]
+        },
+        "best": {
+          "clue": "Japanese",
+          "prob": 0.76,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -540,17 +704,28 @@
           "Fennel",
           "Kohlrabi"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "alcachofa",
+          "artichaut",
+          "artischocke",
+          "carciofo",
+          "alcachofra",
+          "globe artichoke"
+        ],
         "testClues": {
           "snipe": [
             "thistle",
-            "globe",
             "bracts"
           ],
           "decoy": [
             "green",
             "leafy"
           ]
+        },
+        "best": {
+          "clue": "thistle",
+          "prob": 0.972,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -568,17 +743,29 @@
           "Pointer",
           "Beagle"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "dogge",
+          "danois",
+          "alano",
+          "grandanes",
+          "deutschedogge"
+        ],
         "testClues": {
           "snipe": [
             "Scooby",
             "Marmaduke",
-            "giant"
+            "giant",
+            "giant-breed"
           ],
           "decoy": [
             "spots",
             "dog"
           ]
+        },
+        "best": {
+          "clue": "giant-breed",
+          "prob": 0.777,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -598,7 +785,13 @@
         ],
         "bannedTokens": [
           "phonographs",
-          "gramophone"
+          "gramophone",
+          "fonografo",
+          "phonographe",
+          "gramofon",
+          "victrola",
+          "talkingmachine",
+          "recordplayer"
         ],
         "testClues": {
           "snipe": [
@@ -610,6 +803,11 @@
             "edison",
             "invention"
           ]
+        },
+        "best": {
+          "clue": "records",
+          "prob": 0.993,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -634,18 +832,25 @@
           "Goshenite"
         ],
         "bannedTokens": [
-          "zirconium"
+          "zirconium",
+          "diamonique"
         ],
         "testClues": {
           "snipe": [
             "fake",
             "imitation",
-            "cheap"
+            "cheap",
+            "knockoff"
           ],
           "decoy": [
             "sparkly",
             "clear"
           ]
+        },
+        "best": {
+          "clue": "knockoff",
+          "prob": 0.72,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -674,6 +879,11 @@
             "swiss",
             "cheese"
           ]
+        },
+        "best": {
+          "clue": "melted",
+          "prob": 0.955,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -691,7 +901,12 @@
           "Giant squid",
           "Sea cucumber"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "sepia",
+          "seiche",
+          "seppia",
+          "tintenfisch"
+        ],
         "testClues": {
           "snipe": [
             "cuttlebone",
@@ -701,6 +916,11 @@
             "tentacles",
             "ink"
           ]
+        },
+        "best": {
+          "clue": "cuttlebone",
+          "prob": 0.979,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -729,6 +949,11 @@
             "bubbly",
             "sparkling"
           ]
+        },
+        "best": {
+          "clue": "Glera",
+          "prob": 0.979,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -759,6 +984,11 @@
             "space",
             "rocket"
           ]
+        },
+        "best": {
+          "clue": "Russian",
+          "prob": 0.998,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -777,7 +1007,10 @@
           "Pareo"
         ],
         "bannedTokens": [
-          "kilts"
+          "kilts",
+          "feileadh",
+          "philibeg",
+          "filibeg"
         ],
         "testClues": {
           "snipe": [
@@ -789,6 +1022,11 @@
             "skirt",
             "wrap"
           ]
+        },
+        "best": {
+          "clue": "Scotland",
+          "prob": 0.998,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -808,7 +1046,9 @@
         ],
         "bannedTokens": [
           "sundews",
-          "drosera"
+          "drosera",
+          "rossolis",
+          "sonnentau"
         ],
         "testClues": {
           "snipe": [
@@ -820,6 +1060,11 @@
             "carnivorous",
             "insect"
           ]
+        },
+        "best": {
+          "clue": "dewdrops",
+          "prob": 0.984,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -843,7 +1088,11 @@
           "Hovercraft",
           "Jet ski"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "bathyscaph",
+          "batiscafo",
+          "bathyskaph"
+        ],
         "testClues": {
           "snipe": [
             "Trieste",
@@ -854,6 +1103,11 @@
             "underwater",
             "navy"
           ]
+        },
+        "best": {
+          "clue": "Trieste",
+          "prob": 0.877,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -871,7 +1125,9 @@
           "Radon",
           "Carbon"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "helio"
+        ],
         "testClues": {
           "snipe": [
             "balloon",
@@ -882,6 +1138,11 @@
             "gas",
             "light"
           ]
+        },
+        "best": {
+          "clue": "balloon",
+          "prob": 0.983,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -909,6 +1170,11 @@
             "ballroom",
             "couple"
           ]
+        },
+        "best": {
+          "clue": "Argentina",
+          "prob": 0.998,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -937,6 +1203,11 @@
             "french",
             "flaky"
           ]
+        },
+        "best": {
+          "clue": "challah-like",
+          "prob": 0.958,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -954,7 +1225,13 @@
           "Herring",
           "Sea bass"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "trucha",
+          "truite",
+          "forelle",
+          "trota",
+          "truta"
+        ],
         "testClues": {
           "snipe": [
             "rainbow",
@@ -965,6 +1242,11 @@
             "pink",
             "fish"
           ]
+        },
+        "best": {
+          "clue": "rainbow",
+          "prob": 0.827,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -982,7 +1264,10 @@
           "Jelly bean",
           "Candy cane"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "merengue",
+          "meringa"
+        ],
         "testClues": {
           "snipe": [
             "pavlova",
@@ -993,6 +1278,11 @@
             "fluffy",
             "sweet"
           ]
+        },
+        "best": {
+          "clue": "pavlova",
+          "prob": 0.99,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1010,7 +1300,11 @@
           "Shea",
           "Jacaranda"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "karite",
+          "vitellaria",
+          "sheabutter"
+        ],
         "testClues": {
           "snipe": [
             "butter",
@@ -1021,6 +1315,11 @@
             "african",
             "tree"
           ]
+        },
+        "best": {
+          "clue": "moisturizer",
+          "prob": 0.948,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -1055,6 +1354,11 @@
             "detective",
             "british"
           ]
+        },
+        "best": {
+          "clue": "Belgian",
+          "prob": 0.999,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1082,6 +1386,11 @@
             "sea",
             "trident"
           ]
+        },
+        "best": {
+          "clue": "conch",
+          "prob": 0.952,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1100,7 +1409,11 @@
           "Sieve"
         ],
         "bannedTokens": [
-          "sieves"
+          "sieves",
+          "strainer",
+          "tamis",
+          "tamiz",
+          "setaccio"
         ],
         "testClues": {
           "snipe": [
@@ -1112,6 +1425,11 @@
             "baking",
             "mix"
           ]
+        },
+        "best": {
+          "clue": "sift",
+          "prob": 0.981,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1140,6 +1458,11 @@
             "longest",
             "africa"
           ]
+        },
+        "best": {
+          "clue": "Kariba",
+          "prob": 0.995,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1158,18 +1481,25 @@
           "Golf ball"
         ],
         "bannedTokens": [
-          "shuttle"
+          "shuttle",
+          "birdie",
+          "volant",
+          "federball"
         ],
         "testClues": {
           "snipe": [
             "feathers",
-            "birdie",
             "badminton"
           ],
           "decoy": [
             "racket",
             "net"
           ]
+        },
+        "best": {
+          "clue": "badminton",
+          "prob": 0.995,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1187,17 +1517,25 @@
           "Pan flute",
           "Concertina"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "elbow",
+          "unionpipes",
+          "elbowpipes"
+        ],
         "testClues": {
           "snipe": [
             "Irish",
-            "elbow",
             "Ireland"
           ],
           "decoy": [
             "drone",
             "bag"
           ]
+        },
+        "best": {
+          "clue": "Ireland",
+          "prob": 0.938,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1215,17 +1553,29 @@
           "Kilimanjaro",
           "Mont Blanc"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "chogori",
+          "godwinausten",
+          "savagemountain",
+          "dapsang"
+        ],
         "testClues": {
           "snipe": [
             "Karakoram",
             "Pakistan",
-            "savage"
+            "savage",
+            "second-highest",
+            "Baltoro"
           ],
           "decoy": [
             "himalaya",
             "mountain"
           ]
+        },
+        "best": {
+          "clue": "second-highest",
+          "prob": 0.966,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -1250,7 +1600,11 @@
           "Parallelogram"
         ],
         "bannedTokens": [
-          "hexagonal"
+          "hexagonal",
+          "hexagono",
+          "hexagone",
+          "sechseck",
+          "esagono"
         ],
         "testClues": {
           "snipe": [
@@ -1262,6 +1616,11 @@
             "polygon",
             "shape"
           ]
+        },
+        "best": {
+          "clue": "honeycomb",
+          "prob": 0.999,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1279,7 +1638,12 @@
           "Beauty and the Beast",
           "The Little Mermaid"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "cenicienta",
+          "cendrillon",
+          "aschenputtel",
+          "cenerentola"
+        ],
         "testClues": {
           "snipe": [
             "slipper",
@@ -1290,6 +1654,11 @@
             "princess",
             "fairy"
           ]
+        },
+        "best": {
+          "clue": "slipper",
+          "prob": 0.997,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1307,7 +1676,14 @@
           "Star anise",
           "Sumac"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "azafran",
+          "safran",
+          "zafferano",
+          "acafrao",
+          "kesar",
+          "zafaran"
+        ],
         "testClues": {
           "snipe": [
             "crocus",
@@ -1318,6 +1694,11 @@
             "spice",
             "yellow"
           ]
+        },
+        "best": {
+          "clue": "crocus",
+          "prob": 0.997,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1345,6 +1726,11 @@
             "herbivore",
             "jurassic"
           ]
+        },
+        "best": {
+          "clue": "plates",
+          "prob": 0.975,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1362,7 +1748,10 @@
           "Uno",
           "Roulette"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "holdem",
+          "texasholdem"
+        ],
         "testClues": {
           "snipe": [
             "bluff",
@@ -1373,6 +1762,11 @@
             "cards",
             "casino"
           ]
+        },
+        "best": {
+          "clue": "bluff",
+          "prob": 0.974,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1390,7 +1784,10 @@
           "Canvas",
           "Wool"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "cords",
+          "manchester"
+        ],
         "testClues": {
           "snipe": [
             "ridges",
@@ -1401,6 +1798,11 @@
             "blue",
             "cotton"
           ]
+        },
+        "best": {
+          "clue": "ridges",
+          "prob": 0.991,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1419,7 +1821,10 @@
           "Manatee"
         ],
         "bannedTokens": [
-          "narwhals"
+          "narwhals",
+          "narval",
+          "narwal",
+          "seaunicorn"
         ],
         "testClues": {
           "snipe": [
@@ -1430,6 +1835,11 @@
             "tusk",
             "arctic"
           ]
+        },
+        "best": {
+          "clue": "unicorn",
+          "prob": 0.994,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -1464,6 +1874,11 @@
             "stars",
             "sky"
           ]
+        },
+        "best": {
+          "clue": "hunter",
+          "prob": 0.997,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1481,15 +1896,24 @@
           "Gyoza",
           "Pad thai"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "buckwheat"
+        ],
         "testClues": {
           "snipe": [
-            "buckwheat"
+            "toshikoshi",
+            "zaru",
+            "greyish"
           ],
           "decoy": [
             "noodles",
             "japanese"
           ]
+        },
+        "best": {
+          "clue": "toshikoshi",
+          "prob": 0.964,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1507,7 +1931,10 @@
           "Acropolis",
           "Stonehenge"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "oldmountain",
+          "oldpeak"
+        ],
         "testClues": {
           "snipe": [
             "Inca",
@@ -1518,6 +1945,11 @@
             "ruins",
             "ancient"
           ]
+        },
+        "best": {
+          "clue": "Peru",
+          "prob": 0.999,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1536,18 +1968,27 @@
           "Lotus"
         ],
         "bannedTokens": [
-          "marigolds"
+          "marigolds",
+          "calendula",
+          "tagetes",
+          "cempasuchil",
+          "cempasuchitl",
+          "genda"
         ],
         "testClues": {
           "snipe": [
             "garland",
-            "calendula",
             "Muertos"
           ],
           "decoy": [
             "yellow",
             "summer"
           ]
+        },
+        "best": {
+          "clue": "Muertos",
+          "prob": 0.978,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1565,7 +2006,11 @@
           "Portuguese",
           "Romanian"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "samskrta",
+          "sanscrito",
+          "sanskrt"
+        ],
         "testClues": {
           "snipe": [
             "Vedas",
@@ -1576,6 +2021,11 @@
             "dead",
             "ancient"
           ]
+        },
+        "best": {
+          "clue": "Vedas",
+          "prob": 0.999,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1595,7 +2045,10 @@
         ],
         "bannedTokens": [
           "rubiks",
-          "rubik"
+          "rubik",
+          "magiccube",
+          "zauberwurfel",
+          "buvoskocka"
         ],
         "testClues": {
           "snipe": [
@@ -1607,6 +2060,11 @@
             "puzzle",
             "toy"
           ]
+        },
+        "best": {
+          "clue": "scramble",
+          "prob": 0.917,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1624,7 +2082,9 @@
           "Turban",
           "Conical hat"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "jipijapa"
+        ],
         "testClues": {
           "snipe": [
             "Ecuador",
@@ -1635,6 +2095,11 @@
             "brim",
             "sun"
           ]
+        },
+        "best": {
+          "clue": "toquilla",
+          "prob": 0.971,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -1658,17 +2123,25 @@
           "Affogato",
           "Ristretto"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "capuchin",
+          "capuchino",
+          "kapuziner"
+        ],
         "testClues": {
           "snipe": [
             "foam",
-            "frothy",
-            "capuchin"
+            "frothy"
           ],
           "decoy": [
             "espresso",
             "milk"
           ]
+        },
+        "best": {
+          "clue": "frothy",
+          "prob": 0.84,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1688,7 +2161,10 @@
         ],
         "bannedTokens": [
           "kneecap",
-          "kneecaps"
+          "kneecaps",
+          "rotula",
+          "rotule",
+          "kniescheibe"
         ],
         "testClues": {
           "snipe": [
@@ -1698,6 +2174,11 @@
             "leg",
             "bone"
           ]
+        },
+        "best": {
+          "clue": "knee",
+          "prob": 0.989,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1715,7 +2196,10 @@
           "Thresher shark",
           "Goblin shark"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "sphyrna",
+          "cornuda"
+        ],
         "testClues": {
           "snipe": [
             "mallet",
@@ -1726,6 +2210,11 @@
             "shark",
             "predator"
           ]
+        },
+        "best": {
+          "clue": "T-shaped",
+          "prob": 0.949,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1754,6 +2243,11 @@
             "rum",
             "cuban"
           ]
+        },
+        "best": {
+          "clue": "mint",
+          "prob": 0.988,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1771,10 +2265,12 @@
           "Muay Thai",
           "Boxing"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "gentle",
+          "gentleway"
+        ],
         "testClues": {
           "snipe": [
-            "gentle",
             "throws",
             "Kano"
           ],
@@ -1782,6 +2278,11 @@
             "japanese",
             "belt"
           ]
+        },
+        "best": {
+          "clue": "Kano",
+          "prob": 0.939,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1799,16 +2300,25 @@
           "Breadfruit",
           "Horned melon"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "hairy",
+          "rambut"
+        ],
         "testClues": {
           "snipe": [
-            "hairy",
-            "hairs"
+            "furry",
+            "fuzzy",
+            "shaggy"
           ],
           "decoy": [
             "spiky",
             "tropical"
           ]
+        },
+        "best": {
+          "clue": "furry",
+          "prob": 0.753,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1827,18 +2337,27 @@
           "Hawaii"
         ],
         "bannedTokens": [
-          "icelandic"
+          "icelandic",
+          "reykjavik",
+          "island",
+          "islandia",
+          "islande",
+          "islanda"
         ],
         "testClues": {
           "snipe": [
             "geysers",
-            "Reykjavik",
             "Björk"
           ],
           "decoy": [
             "cold",
             "island"
           ]
+        },
+        "best": {
+          "clue": "geysers",
+          "prob": 0.991,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]
@@ -1862,7 +2381,12 @@
           "Galaxy",
           "Comet"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "agujeronegro",
+          "trounoir",
+          "schwarzesloch",
+          "buconero"
+        ],
         "testClues": {
           "snipe": [
             "singularity",
@@ -1873,6 +2397,11 @@
             "space",
             "star"
           ]
+        },
+        "best": {
+          "clue": "horizon",
+          "prob": 0.996,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1891,7 +2420,9 @@
           "Crowbar"
         ],
         "bannedTokens": [
-          "mallets"
+          "mallets",
+          "maillet",
+          "mazo"
         ],
         "testClues": {
           "snipe": [
@@ -1903,6 +2434,11 @@
             "tool",
             "hit"
           ]
+        },
+        "best": {
+          "clue": "croquet",
+          "prob": 0.982,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1920,16 +2456,24 @@
           "Bugle",
           "Saxophone"
         ],
-        "bannedTokens": [],
+        "bannedTokens": [
+          "sackbut",
+          "posaune",
+          "trombon"
+        ],
         "testClues": {
           "snipe": [
-            "slide",
-            "sackbut"
+            "slide"
           ],
           "decoy": [
             "brass",
             "jazz"
           ]
+        },
+        "best": {
+          "clue": "slide",
+          "prob": 0.996,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1949,7 +2493,10 @@
         ],
         "bannedTokens": [
           "pretzels",
-          "brezel"
+          "brezel",
+          "bretzel",
+          "breze",
+          "brezn"
         ],
         "testClues": {
           "snipe": [
@@ -1961,6 +2508,11 @@
             "round",
             "chewy"
           ]
+        },
+        "best": {
+          "clue": "Bavarian",
+          "prob": 0.975,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -1979,7 +2531,9 @@
           "St Patrick's Day"
         ],
         "bannedTokens": [
-          "muertos"
+          "muertos",
+          "diadelosmuertos",
+          "diademuertos"
         ],
         "testClues": {
           "snipe": [
@@ -1991,6 +2545,11 @@
             "october",
             "spooky"
           ]
+        },
+        "best": {
+          "clue": "ofrenda",
+          "prob": 0.994,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -2009,7 +2568,11 @@
           "Frilled lizard"
         ],
         "bannedTokens": [
-          "chameleons"
+          "chameleons",
+          "camaleon",
+          "cameleon",
+          "chamaleon",
+          "camaleonte"
         ],
         "testClues": {
           "snipe": [
@@ -2020,6 +2583,11 @@
             "lizard",
             "green"
           ]
+        },
+        "best": {
+          "clue": "color-changing",
+          "prob": 0.953,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       },
       {
@@ -2047,6 +2615,11 @@
             "ship",
             "sank"
           ]
+        },
+        "best": {
+          "clue": "1915",
+          "prob": 0.944,
+          "model": "perplexity/pplx-decider-v1.3:free"
         }
       }
     ]

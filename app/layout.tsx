@@ -7,10 +7,10 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   title: "Whittle",
-  description: "One word, seven sets. Get the judge to pick the highlighted answer.",
+  description: "One word, seven sets. Make it point to the highlighted answer.",
   openGraph: {
     title: "Whittle",
-    description: "One word, seven sets. Get the judge to pick the highlighted answer.",
+    description: "One word, seven sets. Make it point to the highlighted answer.",
     type: "website",
   },
   twitter: { card: "summary" },
