@@ -58,16 +58,20 @@ function previousDay(id: string): string {
   return d.toISOString().slice(0, 10);
 }
 
-/** Record a finished day. Idempotent per puzzle. Streak = consecutive days completed. */
-export function recordFinish(id: string, score: number): Stats {
+/**
+ * Record a finished level. Called once per level (a level can't be re-finished).
+ * Only the daily level moves the streak: consecutive days completed.
+ */
+export function recordFinish(id: string, score: number, daily: boolean): Stats {
   const s = loadStats();
-  if (s.lastPlayedId === id) return s;
   s.played += 1;
   s.totalPoints += score;
   s.bestScore = Math.max(s.bestScore, score);
-  s.currentStreak = s.lastPlayedId === previousDay(id) ? s.currentStreak + 1 : 1;
-  s.maxStreak = Math.max(s.maxStreak, s.currentStreak);
-  s.lastPlayedId = id;
+  if (daily && s.lastPlayedId !== id) {
+    s.currentStreak = s.lastPlayedId === previousDay(id) ? s.currentStreak + 1 : 1;
+    s.maxStreak = Math.max(s.maxStreak, s.currentStreak);
+    s.lastPlayedId = id;
+  }
   write(STATS_KEY, s);
   return s;
 }

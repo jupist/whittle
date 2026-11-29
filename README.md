@@ -36,7 +36,7 @@ None of these use a `NEXT_PUBLIC_` prefix, so none of them reach the client bund
 
 ## Puzzles
 
-`data/puzzles.json` holds one entry per UTC date, each with 7 rounds. `bannedTokens` and `testClues` are server-only. If no puzzle matches today, the game cycles through the archive. There are currently 10 days (2026-11-28 → 2026-12-07), validated against `perplexity/pplx-decider-v1.3:free` (69/70; the Narwhal set is easier than intended because "tusk" lands it at 71%). The free model has OpenRouter free-tier rate limits.
+`data/puzzles.json` holds one entry per UTC date, each with 7 rounds. `bannedTokens` and `testClues` are server-only. The home page is today's level; every level is also playable at `/level/N` from the levels grid. If no puzzle matches today, the home page cycles through them. There are currently 10 days (2026-11-28 → 2026-12-07), validated against `perplexity/pplx-decider-v1.3:free` (69/70; the Narwhal set is easier than intended because "tusk" lands it at 71%). The free model has OpenRouter free-tier rate limits.
 
 Each round lists `snipe` words (fair clues that should land the target above 55%) and `decoy` words (the obvious first guess, which must stay at or below 60%).
 

@@ -50,3 +50,8 @@ export interface GuessError {
   error: string;
   rejected?: boolean;
 }
+
+export interface Level {
+  id: string;
+  number: number;
+}

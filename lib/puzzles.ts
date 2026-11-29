@@ -1,5 +1,5 @@
 import puzzlesJson from "@/data/puzzles.json";
-import type { PublicPuzzle, WhittlePuzzle } from "./types";
+import type { Level, PublicPuzzle, WhittlePuzzle } from "./types";
 
 const puzzles = puzzlesJson as WhittlePuzzle[];
 const byId = new Map(puzzles.map((p) => [p.id, p]));
@@ -21,13 +21,18 @@ export function getActivePuzzle(now = new Date()): WhittlePuzzle {
   return sorted[((day % sorted.length) + sorted.length) % sorted.length];
 }
 
-/** Allow today's puzzle plus anything already released, never a future one. */
-export function getPlayablePuzzle(id: string, now = new Date()): WhittlePuzzle | null {
-  const active = getActivePuzzle(now);
-  if (id === active.id) return active;
-  const p = byId.get(id);
-  if (!p || p.id > todayId(now)) return null;
-  return p;
+/** Every level is open through the archive. */
+export function getPlayablePuzzle(id: string): WhittlePuzzle | null {
+  return byId.get(id) ?? null;
+}
+
+export function getByNumber(n: number): WhittlePuzzle | null {
+  return puzzles.find((p) => p.number === n) ?? null;
+}
+
+/** The level list for the archive. */
+export function levelList(): Level[] {
+  return [...puzzles].sort((a, b) => a.number - b.number).map((p) => ({ id: p.id, number: p.number }));
 }
 
 export function toPublic(p: WhittlePuzzle): PublicPuzzle {
